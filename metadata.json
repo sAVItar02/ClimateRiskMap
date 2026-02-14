@@ -1,0 +1,8 @@
+
+{
+  "name": "AgShield – Climate Risk Scoring for Crops",
+  "description": "A high-fidelity climate risk analysis platform for agriculture. It combines historical weather data, forecasts, and NDVI vegetation indices to calculate crop-specific risk scores and provide AI-driven mitigation advice.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

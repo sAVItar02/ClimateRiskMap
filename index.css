@@ -1,0 +1,10 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+select option {
+  background-color: #334155;
+  color: #f1f5f9;
+}
